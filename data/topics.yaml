@@ -271,3 +271,25 @@ topics:
   - "行业人士的研究趋势判断"
   - "选题建议与研究资源匹配"
   - "跨方向的研究观点与方法反思"
+
+- slug: dexterous
+  title: "Dexterous"
+  description: "多指灵巧手与双手协同操作的研究，涵盖抓取、遥操作、仿真和策略学习。"
+  semantic_scope:
+  - "多指灵巧抓取与操作"
+  - "双手协同、遥操作与触觉反馈"
+  - "灵巧手策略学习和数据采集"
+
+- slug: dex-product
+  title: "Dex-Product"
+  description: "灵巧手硬件产品及其开发工具、模型资产和仿真配置。"
+  semantic_scope:
+  - "灵巧手硬件与产品"
+  - "产品 SDK、仿真资产与示例"
+
+- slug: ai-product
+  title: "AI Product"
+  description: "将 AI 能力融入具体使用场景的软件、硬件和交互产品。"
+  semantic_scope:
+  - "AI 硬件与自然交互"
+  - "面向具体工作流的 AI 应用"
